@@ -1,0 +1,33 @@
+# Affiliate exits for Krokobyte.
+# Each rule is a temporary 302 to the vendor's official homepage.
+# Do not invent affiliate IDs or tracking parameters.
+
+# TODO: replace with affiliate URL
+/go/handoff https://www.handoff.ai/ 302
+
+# TODO: replace with affiliate URL
+/go/contractor-foreman https://contractorforeman.com/ 302
+
+# TODO: replace with affiliate URL
+/go/arcsite https://www.arcsite.com/ 302
+
+# TODO: replace with affiliate URL
+/go/hubspot https://www.hubspot.com/ 302
+
+# TODO: replace with affiliate URL
+/go/pipedrive https://www.pipedrive.com/ 302
+
+# TODO: replace with affiliate URL
+/go/zoho https://www.zoho.com/crm/ 302
+
+# TODO: replace with affiliate URL
+/go/keap https://keap.com/ 302
+
+# TODO: replace with affiliate URL
+/go/activecampaign https://www.activecampaign.com/ 302
+
+# TODO: replace with affiliate URL
+/go/monday https://monday.com/ 302
+
+# TODO: replace with affiliate URL
+/go/rosie https://heyrosie.com/ 302
